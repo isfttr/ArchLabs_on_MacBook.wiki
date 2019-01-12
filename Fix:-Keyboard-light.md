@@ -1,0 +1,1 @@
+This fix is really easy to implement and will also get the keyboard shortcuts automatically if you use the setting my i3 config file - or just search for the keyword and see how it was implemented. Open the terminal and type `yay -s kbdlight` and install it. The commands are really simple to understand, just read the [git page](https://github.com/WhyNotHugo/kbdlight).
